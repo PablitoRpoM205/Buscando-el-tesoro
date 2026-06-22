@@ -1,0 +1,2 @@
+juego.Registro
+juego.Estadisticas
